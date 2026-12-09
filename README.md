@@ -32,7 +32,6 @@ public class Kartik {
 
     String role       = "Backend Developer & MCA Student";
     String college    = "Vellore Institute of Technology";
-    String cgpa       = "8.28 (current)";
     String[] stack    = {"Java", "Spring Boot", "MongoDB",
                          "Redis", "Docker", "Python"};
     String focus      = "REST APIs, Security, Scalable Systems";
@@ -47,7 +46,7 @@ public class Kartik {
 </td>
 <td width="45%" valign="top">
 
-- 🎓 Pursuing **MCA at VIT** · CGPA **8.28**
+- 🎓 Pursuing **MCA at VIT**
 - 🔐 Love **secure, production-style backends** (JWT, RBAC, Spring Security)
 - 🧠 Strong in **DSA, OOP, DBMS, OS & System Design basics**
 - 🤖 Connecting **Java backends with Python AI microservices**
@@ -160,34 +159,11 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3&section=header" width="100%" alt="divider"/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=KartikGupta31&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KartikGupta31&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=KartikGupta31&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=KartikGupta31&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="trophies"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KartikGupta31&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="activity graph" width="100%"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=3&section=header" width="100%" alt="divider"/>
-
 ## 🎓 Education & Certification
 
 | | Details |
 |---|---|
-| 🎓 **MCA** — Vellore Institute of Technology | 2025 – 2027 · **CGPA 8.28** (current) |
+| 🎓 **MCA** — Vellore Institute of Technology | 2025 – 2027 (ongoing) |
 | 🎓 **BCA** — Jhunjhunwala P.G. College, Ayodhya | 2021 – 2024 · **75.11%** |
 | 📜 **Git & GitHub Bootcamp** — LetsUpgrade | Certificate No: `LUEGGFEB126280` |
 
@@ -213,10 +189,6 @@ flowchart LR
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kartikgupta3105@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KartikGupta31)
-
-<br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
 
 <br/>
 
